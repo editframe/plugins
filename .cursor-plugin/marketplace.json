@@ -1,0 +1,12 @@
+{
+  "name": "editframe-hosted",
+  "owner": {
+    "name": "Editframe"
+  },
+  "plugins": [
+    {
+      "name": "editframe-hosted",
+      "source": "./plugins/editframe-hosted"
+    }
+  ]
+}

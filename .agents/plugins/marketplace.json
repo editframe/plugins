@@ -1,0 +1,20 @@
+{
+  "name": "editframe-hosted",
+  "interface": {
+    "displayName": "Editframe hosted"
+  },
+  "plugins": [
+    {
+      "name": "editframe-hosted",
+      "source": {
+        "source": "local",
+        "path": "./plugins/editframe-hosted"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

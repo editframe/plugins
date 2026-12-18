@@ -1,0 +1,22 @@
+{
+  "name": "editframe-hosted",
+  "version": "1.0.0",
+  "description": "Create, preview, and export videos in hosted Editframe projects.",
+  "author": {
+    "name": "Editframe"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Editframe hosted",
+    "shortDescription": "Create videos with Editframe.",
+    "longDescription": "Create, edit, preview, and export videos in authenticated hosted Editframe projects.",
+    "developerName": "Editframe",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": "Create a video in an Editframe project and show me its preview."
+  }
+}

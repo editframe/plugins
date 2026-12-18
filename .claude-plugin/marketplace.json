@@ -1,0 +1,15 @@
+{
+  "name": "editframe-hosted",
+  "owner": {
+    "name": "Editframe"
+  },
+  "plugins": [
+    {
+      "name": "editframe-hosted",
+      "source": "./plugins/editframe-hosted"
+    }
+  ],
+  "metadata": {
+    "description": "Hosted Editframe video creation and editing tools."
+  }
+}

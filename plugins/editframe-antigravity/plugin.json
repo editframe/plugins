@@ -1,0 +1,16 @@
+{
+  "name": "editframe",
+  "displayName": "Editframe",
+  "description": "Create, preview and edit motion graphics and footage. Export the approved version to MP4.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Editframe",
+    "email": "hello@editframe.com"
+  },
+  "logo": "./logo.png",
+  "suggestedPrompts": [
+    "Create an editable vertical launch video from the Orbit starter. Show me the preview without exporting.",
+    "Animate my quarterly numbers as a motion graphic. Keep the figures exact and show me the preview.",
+    "Find my recording in Editframe and help me add a title and a close-up. Ask which clip if unclear."
+  ]
+}

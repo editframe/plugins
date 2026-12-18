@@ -1,0 +1,8 @@
+{
+  "name": "editframe-hosted",
+  "version": "1.0.0",
+  "description": "Create, preview, and export videos in hosted Editframe projects.",
+  "author": {
+    "name": "Editframe"
+  }
+}
