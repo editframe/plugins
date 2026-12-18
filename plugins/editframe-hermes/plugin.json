@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "editframe",
+  "version": "1.0.2",
+  "description": "Create, preview and edit motion graphics and footage. Export the approved version to MP4.",
+  "author": {
+    "name": "Editframe",
+    "email": "hello@editframe.com"
+  },
+  "homepage": "https://editframe.com/mcp",
+  "repository": "https://github.com/editframe/plugins",
+  "license": "MIT",
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "editframe": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

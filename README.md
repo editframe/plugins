@@ -31,4 +31,5 @@ The public plugin bundle, including its catalog, configuration, documentation, a
 - Claude Code — run `/plugin marketplace add editframe/plugins`, then `/plugin install editframe-hosted@editframe-hosted`.
 - Grok Build (Cursor) — [open the installer](https://cursor.com/link/mcp/install?name=editframe&config=eyJ1cmwiOiJodHRwczovL2VkaXRmcmFtZS5jb20vdjIvYWdlbnQvbWNwIn0%3D) or see [the hosted plugin](plugins/editframe-hosted).
 - Antigravity — clone this repository with `git clone https://github.com/editframe/plugins.git editframe-plugins`. From the same folder run `agy plugin install ./editframe-plugins/plugins/editframe-antigravity`.
+- Hermes Agent — run `hermes mcp add editframe --url https://editframe.com/v2/agent/mcp --auth oauth` and sign in. The [portable plugin](plugins/editframe-hermes) also bundles the editing skill.
 - Codex — use `codex mcp add editframe --url https://editframe.com/v2/agent/mcp` for the server alone. The repository includes a plugin marketplace for clients that support it.
