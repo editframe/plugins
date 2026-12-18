@@ -22,6 +22,10 @@ Ask for a change to the preview, such as “Pause on the end card for one extra 
 
 If tools are missing, restart the conversation and check the server's sign-in status. To disconnect, remove the plugin and revoke its access in Editframe.
 
+## License
+
+The public plugin bundle, including its catalog, configuration, documentation, and skills, is distributed under the [MIT License](LICENSE). The hosted service, SDK, CLI, and renderer retain their own terms. This license does not grant trademark rights.
+
 ## Install from this repository
 
 - Claude Code — run `/plugin marketplace add editframe/plugins`, then `/plugin install editframe-hosted@editframe-hosted`.

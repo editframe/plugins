@@ -21,3 +21,7 @@ Ask your assistant to confirm your Editframe workspace, then send one of these p
 Ask for a change to the preview, such as “Pause on the end card for one extra second.” If the player doesn't appear in chat, open the editor link. Exports require access and consume render time. Review the exact version before requesting an export.
 
 If tools are missing, restart the conversation and check the server's sign-in status. To disconnect, remove the plugin and revoke its access in Editframe.
+
+## License
+
+The public plugin bundle, including its catalog, configuration, documentation, and skills, is distributed under the [MIT License](LICENSE). The hosted service, SDK, CLI, and renderer retain their own terms. This license does not grant trademark rights.

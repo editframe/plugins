@@ -2,7 +2,7 @@
   "name": "editframe",
   "displayName": "Editframe",
   "description": "Create, preview and edit motion graphics and footage. Export the approved version to MP4.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Editframe",
     "email": "hello@editframe.com"

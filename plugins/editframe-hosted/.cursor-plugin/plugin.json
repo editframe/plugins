@@ -1,6 +1,6 @@
 {
   "name": "editframe-hosted",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Create, preview and edit motion graphics and footage. Export the approved version to MP4.",
   "author": {
     "name": "Editframe",
@@ -8,6 +8,7 @@
   },
   "skills": "./skills/",
   "mcpServers": "./mcp.json",
+  "license": "MIT",
   "logo": "./logo.png",
   "homepage": "https://editframe.com/mcp"
 }
